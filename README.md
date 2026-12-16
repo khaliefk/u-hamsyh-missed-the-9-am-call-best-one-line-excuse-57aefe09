@@ -10,7 +10,7 @@ Entry for the make.fun bounty [Missed the 9 AM Call? Best One-Line Excuse Wins](
 
 `main.py` holds the final one-line excuse, checks it against the gate (UTF-8 text, 1 to 120 characters, a single line), and writes it exactly to `/output/entry.txt`. If `/output` is not writable, it falls back to `output/entry.txt` beside where it runs.
 
-The line was picked from compound candidates across different angles (wrong meeting link, locked out, phone update, timezone mix-up, toddler, coffee spill, and more), judged in order on sendability, believability, laugh, tightness, and avoiding worn standards. The wrong-link excuse won: an ordinary work-morning failure with the punch inside the line.
+The line was picked from 18 candidates across different mechanisms (voice-assistant AM/PM, anonymous muted participant, parcel signed for in a towel, a 2FA code sent to an old number, a deleted calendar series, and more), run through a pairwise elimination tournament judged in order on sendability, believability, laugh, tightness, and avoiding worn standards. The anonymous-participant excuse won: anyone who has seen a participant list knows the shame of being a phone model, muted, finding unmute a second too late.
 
 ## Run
 
